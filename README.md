@@ -6,7 +6,6 @@ InfraGuidAI answers infrastructure questions, generates Terraform from approved 
 
 | | |
 |---|---|
-| **AWS Account** | 901607650789 |
 | **Primary region** | us-east-1 (Multi-AZ: us-east-1a + us-east-1b) |
 | **DR region** | ap-south-1 (passive) |
 | **EKS cluster** | `infraguidai-prod` (Kubernetes 1.30) |
@@ -147,7 +146,7 @@ In production the documents are synced to S3; the ingestion-service reads, chunk
 | | |
 |---|---|
 | Cluster | `infraguidai-prod` |
-| Kubernetes | 1.30 |
+| Kubernetes | 1.34 |
 | Node type | t3.large (2 vCPU, 8 GB), Amazon Linux 2 EKS-optimised |
 | Node group | Managed (`infraguidai-prod-ng`) |
 | Sizing | desired 2 / min 2 / max 6 |
