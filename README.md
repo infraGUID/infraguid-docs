@@ -1,8 +1,8 @@
-# InfraGuidAI
+# InfraGuid
 
 **Cloud Infrastructure & Delivery Pipelines — an AI-powered DevOps & Platform-Engineering assistant running on Amazon EKS, provisioned end-to-end with Terraform and delivered through GitOps.**
 
-InfraGuidAI answers infrastructure questions, generates Terraform from approved internal standards, walks engineers through runbooks, and surfaces incident history — all grounded in a curated knowledge base instead of model hallucination. Alongside the chat product, it ships an autonomous **Kubernetes Log Intelligence Agent**: an event-driven Lambda that investigates pod-log anomalies after deployments and emails the on-call engineer a root-cause analysis with a proposed fix.
+InfraGuid answers infrastructure questions, generates Terraform from approved internal standards, walks engineers through runbooks, and surfaces incident history — all grounded in a curated knowledge base instead of model hallucination. Alongside the chat product, it ships an autonomous **Kubernetes Log Intelligence Agent**: an event-driven Lambda that investigates pod-log anomalies after deployments and emails the on-call engineer a root-cause analysis with a proposed fix.
 
 | | |
 |---|---|
